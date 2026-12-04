@@ -1,3 +1,12 @@
+## [0.1.8](https://github.com/Pradumnasaraf/OctoUser/compare/v0.1.7...v0.1.8) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** use GITHUB_TOKEN for releases and start publish workflows directly ([#18](https://github.com/Pradumnasaraf/OctoUser/issues/18)) ([671cfce](https://github.com/Pradumnasaraf/OctoUser/commit/671cfce7423c09f6c65c54c0369e0b2e57ad9d70))
+
+
+
 ## [0.1.7](https://github.com/Pradumnasaraf/OctoUser/compare/v0.1.6...v0.1.7) (2023-07-27)
 
 
@@ -33,15 +42,6 @@
 ### Bug Fixes
 
 * Optimised UI and responsive issue in mobile (small devices). ([#13](https://github.com/Pradumnasaraf/OctoUser/issues/13)) ([4d6112a](https://github.com/Pradumnasaraf/OctoUser/commit/4d6112a12e3de4123acf3b3fc4618ab87f9557f9))
-
-
-
-## [0.1.3](https://github.com/Pradumnasaraf/OctoUser/compare/v0.1.2...v0.1.3) (2022-08-11)
-
-
-### Bug Fixes
-
-* image issue with invalid user ([#2](https://github.com/Pradumnasaraf/OctoUser/issues/2)) ([e9b3017](https://github.com/Pradumnasaraf/OctoUser/commit/e9b3017fd37f64f85f85c80209ce9b766a611b6f))
 
 
 

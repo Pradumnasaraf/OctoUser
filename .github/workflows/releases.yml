@@ -15,7 +15,7 @@ jobs:
 
       - name: Changelog + Version update
         id: changelog
-        uses: TriPSs/conventional-changelog-action@v3
+        uses: TriPSs/conventional-changelog-action@v6
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           version-file: './version.yml'
